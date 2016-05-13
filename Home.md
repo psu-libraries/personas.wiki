@@ -1,3 +1,3 @@
 Persona Directory.
 
-[[Vada Gleason - Library Assessment Analyst|vada_gleason]]
+[[Vada Gleason - Library Assessment Analyst|Vada-Gleason]]
