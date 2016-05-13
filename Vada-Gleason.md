@@ -4,6 +4,8 @@
 
 **Location:** Pattee Paterno
 
+**Age:** Mid 30s
+
 **Tag Line:** I like my charts
 
 ***
@@ -22,4 +24,4 @@ Has used several Business Analysis and Dashboard tools. Relatively knowledgeable
   * MySQL Workbench
 
 ### Pain Points
-Feels none of the tools she uses do everything she wants and ends up spending a lot of time forcing them to her will. Also feels pressured as the tools and technology keep changing.
+Feels none of the tools she uses do everything she wants and ends up spending a lot of time forcing them to her will. Also feels pressured as the tools and technology keep changing. Also is frequently annoyed that she must work so hard to repeat the same analyses on a periodic basis and would like to learn how to be more efficient.
