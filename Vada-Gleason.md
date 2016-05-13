@@ -1,4 +1,3 @@
-#Vada Gleason
 <img style="float: right;" src="https://s3.amazonaws.com/uifaces/faces/twitter/adellecharles/128.jpg"> 
 
 **Job Title:** Library Assessment Analyst
