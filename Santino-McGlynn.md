@@ -23,4 +23,4 @@ Technical skills are limited to MS Word and Excel. He typically learns enough to
   * MS Word
 
 ### Pain Points
-Being new to the field, most of his pain points revolve around the stress of having to develop a research program, and learning the culture and rules and the Institution. He also has concerns about his lack technical skills although he is very knowledgeable about other aspects of his field.
+Being new to the field, most of his pain points revolve around the stress of having to develop a research program, and learning the culture and rules and the Institution. He also has concerns about his lack technical skills although he is very knowledgeable about other aspects of his field. He is also finding it difficult to find time to learn new skills and service his departments amidst all his other meetings.
