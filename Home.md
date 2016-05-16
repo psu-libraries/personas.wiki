@@ -1,5 +1,9 @@
 ### Library Faculty and Staff
 
+This is a template/example persona.
+
+[[Random Citizen - Casual User|Random-Citizen]]
+
 ***
 
 [[Vada Gleason - Library Assessment Analyst|Vada-Gleason]]
