@@ -31,7 +31,10 @@ Despite being modestly funded, her primary research project has generated nearly
 Her secondary project involving molecular tweezers primarily generates technical drawings, demonstration videos and other documents associated with developing an instrument of this type.
 
 ### Technical Skills
-She is already well regarded in her field of molecular physics. She is also highly skilled, although self taught in tinkering and inventing. She can code, albeit clumsily in Python and can cobble together a web page powered by a SQL database. She can barely use Excel having never really needed it. She can also do some sys-admin work as all the graduate students in her lab share responsibility for managing their Amazon Web Services resources. 
+She is already well regarded in her field of molecular physics. She is also highly skilled, although self taught in tinkering and inventing. She can code, albeit clumsily in Python and can cobble together a web page powered by a SQL database. She can barely use Excel having never really needed it. She can also do some sys-admin work as all the graduate students in her lab share responsibility for managing their Amazon Web Services resources. She has also dabbled in using various tools for publishing her work, such as GitHub, FigShare and other services.
 
-### Pain Points (recommended)
-Often the squeaky wheel gets the oil. My pain points are often what you are developing services or features to fix.
+### Pain Points
+Her main concern is that practicing open science won't harm her career. She has seen her advisor be criticized by other faculty in her department for being so open. She would like to be able to demonstrate more clearly that being open benefits here career, and also have her efforts in publishing her data, protocols and similar products be considered as part of her total impact as a researcher. 
+
+While she avidly learns new things, she seldom has time to really learn many skills with sufficient depth to become proficient at them. This applies mostly to computer skills, which she enjoys but really aren't her priority although she understand how important they are in today's worlds.
+
