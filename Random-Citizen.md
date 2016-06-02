@@ -1,23 +1,27 @@
 <img style="float: right;" src="https://s3.amazonaws.com/uifaces/faces/twitter/fffabs/128.jpg"> 
 
-**Job Title:** Casual Library User
+**Job Title (required):** Casual Library User 
 
-**Location:** Here and There
+**Location (recommended):** Here and There
 
-**Age:** a random integer or range
+**Age (required):** a random integer or range
 
-**Tag Line:** Something pertinent to me
+**Tag Line (recommended):** Something pertinent to me
 
 ***
 
-### Profile
+### Profile (required)
 Things about me that affect how I might behave and help you develop more user-centric features or services.
 
-### Job Description
+### Job Description (required)
 Things I would do if I had a job.
 
-### Technical Skills
+### Research (optional)
+
+### Data (optional)
+
+### Technical Skills (optional)
 Describe my technical skills so that you can develop features or services that I can actually use.
 
-### Pain Points
+### Pain Points (recommended)
 Often the squeaky wheel gets the oil. My pain points are often what you are developing services or features to fix.
