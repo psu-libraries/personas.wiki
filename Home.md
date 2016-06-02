@@ -6,13 +6,24 @@ This is a template/example persona.
 
 ***
 
+### Library Personnel
+
 [[Vada Gleason - Library Assessment Analyst|Vada-Gleason]]
 
 [[Santino McGlynn - Liason Librarian to the Humanities|Santino-McGlynn]]
 
-### University Faculty and Staff
-
 ***
 
+### University Faculty
+
+[[Sherman Bernhard - Biology Assistant Professor|Sherman-Bernhard]]
+
+*** 
+
+### Students and Post Docs
+
+[[Patience Hansen - Physics Phd Student|Patience-Hansen]]
+
+***
 
 ### External Personas
