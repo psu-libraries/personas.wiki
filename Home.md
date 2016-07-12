@@ -1,5 +1,3 @@
-### Library Faculty and Staff
-
 This is a template/example persona.
 
 [[Random Citizen - Casual User|Random-Citizen]]
@@ -22,9 +20,25 @@ This is a template/example persona.
 
 *** 
 
-### Students and Post Docs
+### University Administration
+
+***
+
+### Research Associates
+
+***
+
+### Undergraduate Students
+
+*** 
+
+### Graduate Students
 
 [[Patience Hansen - Physics Phd Student|Patience-Hansen]]
+
+***
+
+### Post Docs
 
 ***
 
