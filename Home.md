@@ -18,6 +18,8 @@ This is a template/example persona.
 
 [[Sherman Bernhard - Biology Assistant Professor|Sherman-Bernhard]]
 
+[[﻿Pearl Daugherty IV - Earth and Environmental Systems Institute Associate Research Professor|Pearl Daugherty IV]]
+
 *** 
 
 ### Students and Post Docs
