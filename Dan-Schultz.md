@@ -1,3 +1,5 @@
+<img style="float: right;" width="300", height="300", src="https://upload.wikimedia.org/wikipedia/commons/1/13/Daniel_Ingram_Profile.png"> 
+
 **Job Title**: Phd student
 
 **Location**: Engineering science and Mechanics
