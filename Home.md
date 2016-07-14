@@ -26,7 +26,7 @@ This is a template/example persona.
 
 ### Research Associates
 
-[[Rubie Basco II - Fixed-term Research Faculty College of Engineering Transportation Institute|Rubie-BascoII]]
+[[Rubie Basco II - Fixed-term Research Faculty College of Engineering Transportation Institute|Rubie Basco II]]
 
 ***
 
