@@ -39,7 +39,7 @@ This is a template/example persona.
 
 [[Dan Schultz - Engineering sciences Phd Student|Dan-Schultz]]
 
-[[Arlie Arnsen - Entomology PhD Student|Arlie-Arnsen]]
+[[Arlie Ernser - Entomology PhD Student|Arlie-Ernser]]
 
 ***
 
