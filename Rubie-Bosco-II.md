@@ -1,3 +1,3 @@
-<img style="float: right;" width="300", height="300", src="https://upload.wikimedia.org/wikipedia/commons/5/55/FRANK_BURLESON%2C_STAFF_RESEARCH_ASSOCIATE_AT_STATEWIDE_AIR_POLLUTION_RESEARCH_CENTER%2C_MEASURING_-_NARA_-_542664.tif">
+<img style="float: right;" width="300", height="300", src="https://upload.wikimedia.org/wikipedia/commons/0/07/Adrian_Pabst%2C_IEIS_conference_%C2%ABThe_Politics_of_Virtue%2C_the_crisis_of_liberalism_and_the_post-liberal_future%C2%BB.jpg">
 
 a
