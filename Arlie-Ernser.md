@@ -9,7 +9,7 @@
 ***
 
 ### Profile
-Arlie is a Mexican native with graduate training from a Mexican university who has recently come to Penn State as a Phd student to work on some family of insects that are generally considered to be a nuisance to people and agricultural crops. He hopes to take the knowledge and science skills that he gains as a graduate student in the U.S. back to his native Mexico and work in an applied context on in the agricultural industry.
+Arlie is a Guatemalan native with graduate training from a Guatemalan university who has recently come to Penn State as a Phd student to work on some family of insects that are generally considered to be a nuisance to people and agricultural crops. He hopes to take the knowledge and science skills that he gains as a graduate student in the U.S. back to his native Guatemala and work in an applied context on in the agricultural industry.
 
 ### Job Description
 As a PhD student, he is piecing funding together from multiple sources including being the lead on a 1-year industry funded project to develop a non-pesticide based set of best-management practices as treatment for pest insects in southeastern PA farms. As southeastern PA suburbs have grown into agricultural areas some suburban residents have begun to complain about pest insects emanating from agricultural production areas and organize themselves against local agricultural zoning.
