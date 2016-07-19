@@ -18,6 +18,8 @@ This is a template/example persona.
 
 [[﻿Pearl Daugherty IV - Earth and Environmental Systems Institute Associate Research Professor|Pearl Daugherty IV]]
 
+[[Janie Weimann - Cave Microbiologist|Janie-Weimann]]
+
 *** 
 
 ### University Administration
