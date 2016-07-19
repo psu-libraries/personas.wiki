@@ -15,7 +15,7 @@ Malinda is nearing the end of her stint at Penn State's College of Communication
 
 ### Job Description (required)
    
-
+As an honor student, Melinda needs to complete her honors thesis as part of her requirements for graduation.
 ### Research (optional)
 She would like to explore the affect of music in TV advertising, but has not found the data that provides her with the relationships she would wants to research.
 
