@@ -1,4 +1,4 @@
-<img style="float: right;" src="http://uifaces.com/brynn"> 
+<img style="float: right;" src="https://s3.amazonaws.com/uifaces/faces/twitter/brynn/128.jpg"> 
 
 **Job Title (required):** Casual Library User 
 
