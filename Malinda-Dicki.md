@@ -1,6 +1,6 @@
 <img style="float: right;" src="https://s3.amazonaws.com/uifaces/faces/twitter/brynn/128.jpg"> 
 
-**Job Title (required):** Casual Library User 
+**Job Title (required):** Undergraduate Student, College of Communication, Honors Student
 
 **Location (recommended):** Here and There
 
