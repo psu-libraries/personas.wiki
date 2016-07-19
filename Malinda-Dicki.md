@@ -21,7 +21,7 @@ Things I would do if I had a job.
 ### Data (optional)
 
 ### Technical Skills (optional)
-Describe my technical skills so that you can develop features or services that I can actually use.
+
 
 ### Pain Points (recommended)
 Often the squeaky wheel gets the oil. My pain points are often what you are developing services or features to fix.
