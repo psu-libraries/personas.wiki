@@ -22,6 +22,8 @@ This is a template/example persona.
 
 ### University Administration
 
+[[William M. Finnerty - Director, Office of Sponsored Programs|William M. Finnerty]]
+
 ***
 
 ### Research Associates
