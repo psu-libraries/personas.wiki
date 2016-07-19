@@ -11,17 +11,18 @@
 ***
 
 ### Profile (required)
-Things about me that affect how I might behave and help you develop more user-centric features or services.
+Malinda is nearing the end of her stint at Penn State's College of Communication and want to finish strong by doing something challenging with her honors thesis.  It been two years since she took a course in statistics, but has realize through her course work how important analytics are for advertising.  
 
 ### Job Description (required)
-Things I would do if I had a job.
+   
 
 ### Research (optional)
+She would like to explore the affect of music in TV advertising, but has not found the data that provides her with the relationships she would wants to research.
 
 ### Data (optional)
 
 ### Technical Skills (optional)
-
+Understands how to use SPSS, but is not confident in deciding what type of analysis to use.
 
 ### Pain Points (recommended)
-Often the squeaky wheel gets the oil. My pain points are often what you are developing services or features to fix.
+Melinda has rudimentary understanding of statistics, but very little experience in survey design.  
