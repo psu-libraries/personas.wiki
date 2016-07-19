@@ -50,6 +50,8 @@ This is a template/example persona.
 
 [[Arlie Ernser - Entomology PhD Student|Arlie-Ernser]]
 
+[[Tao Nguyen - Education Policy Studies Phd Student|Tao-Nguyen]]
+
 ***
 
 ### Post Docs
