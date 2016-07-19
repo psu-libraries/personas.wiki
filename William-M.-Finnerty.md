@@ -1,27 +1,27 @@
 <img style="float: right;" src="https://s3.amazonaws.com/uifaces/faces/twitter/davidburlton/128.jpg"> 
 
-**Job Title (required):** Casual Library User 
+**Job Title (required):** Director, Office of Sponsored Programs 
 
-**Location (recommended):** Here and There
+**Location (recommended):** R1 University in the Big Ten Academic Alliance
 
-**Age (required):** a random integer or range
+**Age (required):** 50+
 
-**Tag Line (recommended):** Something pertinent to me
+**Tag Line (recommended):** Compliance wonk
 
 ***
 
 ### Profile (required)
-Things about me that affect how I might behave and help you develop more user-centric features or services.
+Bill Finnerty has been directing his institution's OSP for many years, well before the National Institutes of Health, the National Science Foundation, and other agencies began requiring submission of data management plans (DMPs) with grant proposals. As someone with graduate degrees in anthropology and thus a history of collaborating on research, including publications, Finnerty has a deep understanding of research processes and what faculty researchers care about (and don't care about). [to be continued] 
 
 ### Job Description (required)
-Things I would do if I had a job.
+Directs Office of Sponsored Research
 
 ### Research (optional)
 
 ### Data (optional)
 
 ### Technical Skills (optional)
-Describe my technical skills so that you can develop features or services that I can actually use.
+Not much beyond word processing, Excel, Access, and Box.
 
 ### Pain Points (recommended)
-Often the squeaky wheel gets the oil. My pain points are often what you are developing services or features to fix.
+Scalability in terms of assistance with research data in the context of grant proposal preparation.
