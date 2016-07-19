@@ -2,11 +2,11 @@
 
 **Job Title (required):** Undergraduate Student, College of Communication, Honors Student
 
-**Location (recommended):** Here and There
+**Location (recommended):** University Park Campus
 
-**Age (required):** a random integer or range
+**Age (required):** 21
 
-**Tag Line (recommended):** Something pertinent to me
+**Tag Line (recommended):** High achiever, Eager to graduate, Advertising student
 
 ***
 
