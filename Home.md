@@ -20,6 +20,9 @@ This is a template/example persona.
 
 [[Janie Weimann - Cave Microbiologist|Janie-Weimann]]
 
+[[Mauricio-Cormier - Cognitive Psychology associate professor |Mauricio-Cormier]]
+
+
 *** 
 
 ### University Administration
