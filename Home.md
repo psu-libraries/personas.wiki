@@ -55,6 +55,8 @@ This is a template/example persona.
 
 [[Tao Nguyen - Education Policy Studies Phd Student|Tao-Nguyen]]
 
+[[Phoebe Abernathy - College of Agricultural Science|Phoebe-Abernathy]]
+
 ***
 
 ### Post Docs
