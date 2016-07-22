@@ -43,6 +43,8 @@ This is a template/example persona.
 
 [[Malinda Dicki  - College of Communication Honors Student|Malinda-Dicki]]
 
+[[Ron Kris - College of Liberal Arts, Honors Student in Sociology|Ron-Kris]]
+
 *** 
 
 ### Graduate Students
