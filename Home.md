@@ -10,6 +10,8 @@ This is a template/example persona.
 
 [[Santino McGlynn - Liason Librarian to the Humanities|Santino-McGlynn]]
 
+[[Margot Schultz - Library Faculty, University Libraries|Margot-Schultz]]
+
 ***
 
 ### University Faculty
