@@ -62,6 +62,8 @@ This is a template/example persona.
 
 [[Phoebe Abernathy - College of Agricultural Science|Phoebe-Abernathy]]
 
+[[Clare Franecki - School of Nursing|Clare-Franecki]]
+
 ***
 
 ### Post Docs
