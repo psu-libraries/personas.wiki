@@ -22,8 +22,9 @@ This is a template/example persona.
 
 [[Janie Weimann - Cave Microbiologist|Janie-Weimann]]
 
-[[Mauricio-Cormier - Cognitive Psychology associate professor |Mauricio-Cormier]]
+[[Mauricio Cormier - Cognitive Psychology associate professor |Mauricio-Cormier]]
 
+[[Garry Green - Adjunct Professor in History|Garry-Green]]
 
 *** 
 
