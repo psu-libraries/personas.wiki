@@ -14,7 +14,7 @@
 Margot performs a variety of services related to answering research questions based on surveys and other assessment instruments used by the libraries.
 
 ### Job Description (required)
-Things I would do if I had a job.
+Margot is a Library Faculty member who has tenure status.
 
 ### Research (optional)
 
