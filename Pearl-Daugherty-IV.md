@@ -1,4 +1,4 @@
-<img style="float: right;" width="300", height="300", src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Dr._Timothy_D._Stark%2C_Ph.D.%2C_P.E.jpg">
+<img style="float: right;" width="300", height="300", src="https://s3.amazonaws.com/uifaces/faces/twitter/evagiselle/128.jpg">
 
 **Job Title:** Associate Professor, Department of Civil Engineering
 
