@@ -1,4 +1,4 @@
-<img style="float: right;" src="https://s3.amazonaws.com/uifaces/faces/twitter/fffabs/128.jpg"> 
+<img style="float: right;" src="http://uifaces.com/nuraika"> 
 
 **Job Title (required):** Post-doc, College of Health and Human Development 
 
