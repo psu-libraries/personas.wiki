@@ -36,5 +36,7 @@ She is already well regarded in her field of molecular physics. She is also high
 ### Pain Points
 Her main concern is that practicing open science won't harm her career. She has seen her advisor be criticized by other faculty in her department for being so open. She would like to be able to demonstrate more clearly that being open benefits here career, and also have her efforts in publishing her data, protocols and similar products be considered as part of her total impact as a researcher. 
 
+Robyn addition (delete if don't agree!): She is also concerned about the size of her files and required data storage.  If she needs to use institutional resources rather than Amazon services, she needs to know what is available, how secure it is, and how amenable it is to serving as an open resource in sharing her data.
+
 While she avidly learns new things, she seldom has time to really learn many skills with sufficient depth to become proficient at them. This applies mostly to computer skills, which she enjoys but really aren't her priority although she understand how important they are in today's worlds.
 
