@@ -35,3 +35,5 @@ Janie's primary frustration is in keeping the relationships between all her piec
 In her work with other researchers they often find it difficult to communicate what they see because they use different names for different shapes and patterns found in the slides. One pattern for instance looks like a dried up cholla cactus, but that is not a reference most people would understand unless they have seen one.
 
 Her final point of frustration was her project website. She worked with a web developer who made a nice looking website, but didn't understand the kinds and types of data she was working with, nor did he appreciate the importance of linking the various images and data files together. The result was a website that did a good job describing her project, and displaying some very beautiful images, but not presenting them as data.
+
+She has also uploaded some of her data into her institutional repository. However, she is unsure if this is the best outlet for her work. She also isn't sure how to best organize and document here data for user by others.
