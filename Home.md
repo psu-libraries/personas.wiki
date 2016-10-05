@@ -26,6 +26,8 @@ This is a template/example persona.
 
 [[Garry Green - Adjunct Professor in History|Garry-Green]]
 
+[[Frederick Cormier - Professor in Horticulture|Frederick-Cormier]]
+
 *** 
 
 ### University Administration
