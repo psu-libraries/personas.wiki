@@ -24,7 +24,7 @@ One of the challenges in her research is determining what is an actual microbe. 
 ### Data
 Janie's primary data is derived from her samples. Each sample, scraped from a cave wall. The location is noted and a photograph of the sample spot is taken. Scanning electron micrograph images are taken from the samples to try to find microbes. Images are often close-ups from previous images. In addition she uses x-ray diffraction to analyze the chemical composition of samples and specific spots. She also takes samples from specific spots and attempts to get genetic sequences from them. She tries to link the various close ups and additional tests so that the locations can be found on larger scale images.
 
-While her data is not large (10-50 MB) and results in only thousands of files, it is fairly complex in that each image or piece of data can be linked with a number of other images or pieces of data. 
+While her data is not large (10-50 MB) and results in only thousands of files, it is fairly complex in that each image or piece of data can be linked with a number of other images or pieces of data. However, as her team has delved deeper into Genomics, some of her files have gotten as big as 5-10GB per file. 
 
 ### Technical Skills
 Her technical skill is limited those associated with biology, genetics and electron microscopy. She tries to collaborate closely with others with skills she doesn't have.
