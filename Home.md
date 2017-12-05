@@ -14,8 +14,6 @@ This is a template/example persona.
 
 [[Magnus Steuber - Associate Dean, University Libraries|Magnus-Steuber]]
 
-[[Profile McProfileface - Random Dood|Profile-McProfileface]]
-
 ***
 
 ### University Faculty
