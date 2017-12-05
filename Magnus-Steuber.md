@@ -1,4 +1,4 @@
-<img style="float: right;" src="https://randomuser.me/api/portraits/women/53.jpg"> 
+<img style="float: right;" src="https://s3.amazonaws.com/uifaces/faces/twitter/dancounsell/128.jpg"> 
 
 **Job Title (required):** Associate Dean, University Libraries
 
