@@ -11,17 +11,28 @@
 ***
 
 ### Profile (required)
-Margot performs a variety of services related to answering research questions based on surveys and other assessment instruments used by the libraries.
+
+Magnus has a B.S. in English, and MILS and is working toward a PhD. He is relatively new to his position but enjoys it a great deal. He has been a librarian for some time, with a variety of different experiences. Outside of work, he enjoys time with his family. Unfortunately given his job, and his family has little time for other outside interests at the moment.
 
 ### Job Description (required)
-Margot is a Library Faculty member who has tenure status.
+
+As one of three assistant deans, has a rather broad portfolio or responsibilities. These include, instructional support, supporting the campuses and assessment. Much of his time is spent in meetings, where is is responsible for directing the overall direction of various library initiatives. He also works closely with other administrative people at the University, as well as national groups such as ARL.
+
 
 ### Research (optional)
 
+His current research is part of his PhD work. It focuses on ways to assess the library role in determining student outcomes. 
+
 ### Data (optional)
 
+Given the breadth of his responsibilities, he uses a wide variety of data. Typically it comes to him in summarized form, which he prefers. Often, the summarized data he receives comes from a variety of sources. Often he is unable to get some data he requires, such as committees and their compositions. Much of the data he needs isn't currently collected.
+
+His research uses a variety of data sources, including surveys with personal information and data from the web.
+
 ### Technical Skills (optional)
-Has a good working knowledge of commonly used statistical software packages such as SPSS, Minitab, and R.
+
+Some experience with SPSS. Mostly uses Excel right now. Most of the data he gets is analyzed and summarized before he gets it. 
 
 ### Pain Points (recommended)
-While Margot has a good working knowledge of statistics, the data that are collected often don’t meet one or more of the assumptions needed to do normal parametric tests (i.e., Likert scale data that are ordinal, categorical data). She has good ideas on how to deal with these violated assumptions, but she wants to check with a consultant to make sure her team is treating this non-continuous data correctly.
+
+His frustration comes in several forms. First, he often needs to combine disparate streams of data. There is currently now way to easily accomplish this. Also, some of the data he needs is not currently collected, or not collected an a useable format. Much of the data he requires is created outside of the Libraries, and therefore harder to integrate. Finally, he must often report data to others in the University and also to External agencies. This is currently not automated.
