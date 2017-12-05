@@ -12,6 +12,8 @@ This is a template/example persona.
 
 [[Margot Schultz - Library Faculty, University Libraries|Margot-Schultz]]
 
+[[Magnus Steuber - Associate Dean, University Libraries|Magnus-Steuber]]
+
 ***
 
 ### University Faculty
