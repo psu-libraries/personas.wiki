@@ -14,7 +14,7 @@ This is a template/example persona.
 
 [[Magnus Steuber - Associate Dean, University Libraries|Magnus-Steuber]]
 
-[[ Jeremiah Buchanan - Manager, Subject Library| Jeremiah-Buchanan]]
+[[Jeremiah Buchanan - Manager, Subject Library| Jeremiah-Buchanan]]
 
 ***
 
