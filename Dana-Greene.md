@@ -4,11 +4,11 @@
 
 ### Job Title
 Health Sciences Liaison Librarian
-### Location: 
+### Location
 Paterno Library
-### Age: 
+### Age 
 46
-### Tag Line: 
+### Tag Line
 Biology: The only science where multiplication and division mean the same thing. 
 ________________________________________
 ## Profile
