@@ -18,6 +18,8 @@ This is a template/example persona.
 
 [[Dana Greene - Liaison Librarian to the Health Sciences|Dana Greene]]
 
+[[Eddie Garza - Access Services|Eddie-Garza]]
+
 ***
 
 ### University Faculty
